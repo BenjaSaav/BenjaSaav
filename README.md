@@ -1,6 +1,6 @@
 ## Benjamín Saavedra
 
-**Ingeniería en Computación e Informática**
+**Estudiante en Ingeniería en Computación e Informática**
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:benjamin_saavedra18@outlook.com)
 
